@@ -22,7 +22,8 @@ class MainActivity : ComponentActivity() {
         enableEdgeToEdge()
         setContent {
             Screen_NavTheme {
-                NavComponent()
+                //NavComponent()
+                Screen3()
             }
         }
     }
