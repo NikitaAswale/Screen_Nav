@@ -22,8 +22,7 @@ class MainActivity : ComponentActivity() {
         enableEdgeToEdge()
         setContent {
             Screen_NavTheme {
-                //NavComponent()
-                Screen3()
+                NavComponent()
             }
         }
     }
@@ -42,6 +41,10 @@ class MainActivity : ComponentActivity() {
 
             composable("Screen2") {
                 Screen2(navController = navController)
+            }
+
+            composable ("Screen3"){
+                Screen3(navController = navController)
             }
         }
     }

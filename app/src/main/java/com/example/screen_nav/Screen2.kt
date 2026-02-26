@@ -99,7 +99,7 @@ fun Screen2(navController: NavController){
 
                 Spacer(Modifier.height(24.dp))
 
-                Button(onClick = {},
+                Button(onClick = {navController.navigate("Screen3")},
                     modifier = Modifier.fillMaxWidth(),
                     shape = RoundedCornerShape(12.dp),
                     elevation = ButtonDefaults.buttonElevation(4.dp),
